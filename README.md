@@ -25,10 +25,10 @@
     </td>
     <td align="center" width="220">
       <a href="https://github.com/faidychka/RTP">
-        <img src="rtp-logo.svg" width="96" height="96" alt="RTP"><br><br>
+        <img src="https://raw.githubusercontent.com/faidychka/RTP/main/docs/logo.png" height="96" alt="RTP"><br><br>
         <b>RTP</b>
       </a>
-      <br><sub>Remnawave Statistics Panel.<br>Скоро.</sub>
+      <br><sub>Статистика трафика для Remnawave.<br>Один бинарник на Go + SQLite.</sub>
     </td>
   </tr>
 </table>
