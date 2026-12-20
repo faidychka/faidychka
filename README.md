@@ -25,7 +25,7 @@
     </td>
     <td align="center" width="220">
       <a href="https://github.com/faidychka/RTP">
-        <img src="https://raw.githubusercontent.com/faidychka/RTP/main/docs/logo.png" height="96" alt="RTP"><br><br>
+        <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faidychka/RTP/main/docs/icon-light.png"><img src="https://raw.githubusercontent.com/faidychka/RTP/main/docs/icon-dark.png" width="96" height="96" alt="RTP"></picture><br><br>
         <b>RTP</b>
       </a>
       <br><sub>Статистика трафика для Remnawave.<br>Один бинарник на Go + SQLite.</sub>
