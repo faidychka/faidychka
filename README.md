@@ -1,16 +1,51 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**faidychka/faidychka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет, я Фэйд 👋
 
-Here are some ideas to get you started:
+Делаю VPN-инфраструктуру, SSH-клиенты и ботов.<br>
+Иногда сам, чаще вместе с нейросетью.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/faidychka/nginxRelayer">
+        <img src="https://raw.githubusercontent.com/faidychka/nginxRelayer/main/docs/logo.png" width="96" height="96" alt="Nginx Relay"><br><br>
+        <b>Nginx Relay</b>
+      </a>
+      <br><sub>Один порт 443, много VPN-нод.<br>Раскидывает трафик по SNI.</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/faidychka/amethyst-ssh">
+        <img src="https://raw.githubusercontent.com/faidychka/amethyst-ssh/main/build/appicon.png" width="96" height="96" alt="Amethyst SSH"><br><br>
+        <b>Amethyst SSH</b>
+      </a>
+      <br><sub>SSH-клиент на Go + Wails.<br>Вкладки, SFTP, 25 тем.</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/faidychka/RTP">
+        <img src="rtp-logo.svg" width="96" height="96" alt="RTP"><br><br>
+        <b>RTP</b>
+      </a>
+      <br><sub>Remnawave Statistics Panel.<br>Скоро.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### На чём пишу
+
+<img src="https://skillicons.dev/icons?i=go,py,js,html,css,bash,docker,nginx,linux&perline=9" alt="Go, Python, JavaScript, HTML, CSS, Bash, Docker, Nginx, Linux">
+
+<br><br>
+
+### ⚠️ Дисклеймер
+
+Весь код в этом профиле **навайбкожен**.<br>
+Я не пишу код, я веду с ним переговоры.
+
+<sub>Если что-то работает, это не баг, а приятная неожиданность.</sub>
+
+</div>
